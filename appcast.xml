@@ -3,23 +3,12 @@
     <channel>
         <title>Remnant Bible</title>
         <item>
-            <title>1.7.1</title>
-            <pubDate>Thu, 10 Dec 2026 21:28:50 +0900</pubDate>
-            <sparkle:version>10701</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <title>1.8.0</title>
+            <pubDate>Fri, 11 Dec 2026 01:03:59 +0900</pubDate>
+            <sparkle:version>10800</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-1.7.1.dmg" length="4940389" type="application/octet-stream" sparkle:edSignature="X8llmDzsWlh87U+9wHpUX3CmTVF+6hAfxPi0+tIeRCDGKnJ3S0mEd5ZQCjEiETj58/wXswLfiXcMyC7S/8qZCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/Remnant%20Bible10701-10700.delta" sparkle:deltaFrom="10700" length="2498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="827856" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="PO1XkZ5Qvo/KzdCPJmmQqZDrMn8uf5RTahWGaOIR6hhGvvXy+xH+ArIaAsirO7XiSGQXc8Qp1m1LGzxDzzgrBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.7.0</title>
-            <pubDate>Thu, 10 Dec 2026 21:19:12 +0900</pubDate>
-            <sparkle:version>10700</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-1.7.0.dmg" length="4940410" type="application/octet-stream" sparkle:edSignature="+5CKJIzz9hqg9GjgcgTpXt/RxEZ+RwfebgBz1ydqmvQHbiMqXO32hk1TTVK10729F4X3r2oSNbSyWi4ofuU4AA=="/>
+            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-1.8.0.dmg" length="2828315" type="application/octet-stream" sparkle:edSignature="Cr+3qd6WIPDcSGB+9SWr2aghxfnIzz2mUU7KpDMXqJnVYbgZwV3ooeIZ5pLed7YmD7TrEtegbTEFgJABQ14cCQ=="/>
         </item>
     </channel>
 </rss>
