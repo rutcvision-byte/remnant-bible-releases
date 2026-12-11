@@ -3,12 +3,12 @@
     <channel>
         <title>Remnant Bible</title>
         <item>
-            <title>1.9.8</title>
-            <pubDate>Fri, 11 Dec 2026 08:49:38 +0900</pubDate>
-            <sparkle:version>10908</sparkle:version>
-            <sparkle:shortVersionString>1.9.8</sparkle:shortVersionString>
+            <title>1.9.9</title>
+            <pubDate>Sat, 12 Dec 2026 00:01:01 +0900</pubDate>
+            <sparkle:version>10909</sparkle:version>
+            <sparkle:shortVersionString>1.9.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-1.9.8.dmg" length="2601898" type="application/octet-stream" sparkle:edSignature="z3czu2xZ42jZRzjKai2xp7aD86ys5cTICMWlfKjJnrMYsQ+J9kCejN5lJrXw7RKcd1bZnkTe4I3FHG8d75vVCA=="/>
+            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-1.9.9.dmg" length="3007915" type="application/octet-stream" sparkle:edSignature="w4wUjB4cssBO4/m9JScvHd9NzNbIXeeid9p/+IaDLQWrAv1/o5ZD56m16hBeRkuVtBFCF8kVi4OHNZR+KL8FDQ=="/>
         </item>
     </channel>
 </rss>
