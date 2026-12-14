@@ -8,7 +8,7 @@
             <sparkle:version>20200</sparkle:version>
             <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-2.2.0.dmg" length="2702623" type="application/octet-stream" sparkle:edSignature="8FLw8gtIV1I7MGP9abkG/HASOjw7LQ0pJ15KR1sS2/vjzQ9Mpkqi4u7XnmhSZfrb0CD5nXeFeH4FhPMiCHotAw=="/>
+            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-2.2.0.dmg" length="2703600" type="application/octet-stream" sparkle:edSignature="kE1Tn/0c7Ohz792ganPtCfWTOnA+wF5Dhrgruq7VeARajQeLSW+VWi76emRUMABNd+LbLPsxYO3Zr/dldmzpBA=="/>
         </item>
     </channel>
 </rss>
