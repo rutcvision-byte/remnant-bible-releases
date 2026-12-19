@@ -3,12 +3,12 @@
     <channel>
         <title>Remnant Bible</title>
         <item>
-            <title>2.2.1</title>
-            <pubDate>Thu, 17 Dec 2026 04:13:16 +0900</pubDate>
-            <sparkle:version>20201</sparkle:version>
-            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+            <title>2.3</title>
+            <pubDate>Sun, 20 Dec 2026 01:35:05 +0900</pubDate>
+            <sparkle:version>20300</sparkle:version>
+            <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-2.2.1.dmg" length="2713241" type="application/octet-stream" sparkle:edSignature="KPGVMsJdymicXj5GEPduaZcO2kxAfrDbzgFsoxhUksXPDUOpnV7ibFlt5f6zOoNaFBSdLXZ34l1qykRtbDZYDw=="/>
+            <enclosure url="https://rutcvision-byte.github.io/remnant-bible-releases/RemnantBible-2.3.dmg" length="2725026" type="application/octet-stream" sparkle:edSignature="tXrPx4GMiTURiitw6zt/+NU0vz0uu5CX5Uoshrk9Q0j/WG2tDMp3Px69w8NbnMkSA2Y01dpPCQrgIOPwfun+CA=="/>
         </item>
     </channel>
 </rss>
